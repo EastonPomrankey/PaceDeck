@@ -1,0 +1,1 @@
+Notes: The db connection got screwed up and we need to figure out why its not sending this to my git repo.
