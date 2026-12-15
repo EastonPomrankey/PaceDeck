@@ -1,7 +1,7 @@
 ﻿using System;
 using Microsoft.EntityFrameworkCore.Migrations;
 
-namespace PaceDeck.Web.Data.Migrations
+namespace PaceDeck.Data.Migrations
 {
     public partial class CreateIdentitySchema : Migration
     {

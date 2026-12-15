@@ -1,4 +1,4 @@
-namespace PaceDeck.Web.Models;
+﻿namespace PaceDeck.Models;
 
 public class ErrorViewModel
 {

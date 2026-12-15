@@ -1,6 +1,6 @@
-using Microsoft.AspNetCore.Identity;
+﻿using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
-using PaceDeck.Web.Data;
+using PaceDeck.Data;
 
 var builder = WebApplication.CreateBuilder(args);
 

@@ -1,5 +1,5 @@
 <Solution>
   <Folder Name="/src/">
-    <Project Path="src/PaceDeck.Web/PaceDeck.Web.csproj" />
+    <Project Path="PaceDeck/PaceDeck.csproj" />
   </Folder>
 </Solution>

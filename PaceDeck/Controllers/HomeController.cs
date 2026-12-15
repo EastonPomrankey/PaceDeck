@@ -1,8 +1,8 @@
-using System.Diagnostics;
+﻿using System.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
-using PaceDeck.Web.Models;
+using PaceDeck.Models;
 
-namespace PaceDeck.Web.Controllers;
+namespace PaceDeck.Controllers;
 
 public class HomeController : Controller
 {
